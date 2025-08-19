@@ -44,7 +44,7 @@ This section provides descriptions of the three core actor flow diagrams in the 
 
 ---
 
-## 🏠 Room Seeker Flow Diagram  
+## Room Seeker Flow Diagram  
 
 ![Room Seeker Flow Diagram](https://github.com/DebashisDhali/FindMyLivingRoom/blob/main/src/assets/images/Room_Seeker_Flow_Diagram.png)
 
