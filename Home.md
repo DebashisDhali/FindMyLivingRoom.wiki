@@ -37,7 +37,24 @@
 8. **Profile Screen** → User details, saved listings, past bookings.  
 9. **Closing/Credits Page** → Project information and developer credits.  
 
-**Flow Example:**  
+
+# 📊 Flow Diagrams Overview
+
+This section provides descriptions of the three core actor flow diagrams in the *FindMyStay* platform: **Room Seeker**, **Landlord**, and **Admin**. Each diagram includes both the image and workflow description.
+
+---
+
+## 🏠 Room Seeker Flow Diagram  
+
+![Room Seeker Flow Diagram](https://github.com/DebashisDhali/FindMyLivingRoom/blob/main/src/assets/images/Room_Seeker_Flow_Diagram.png)
+
+The **Room Seeker Flow Diagram** represents the step-by-step activities of a user searching for accommodation in the *FindMyStay* platform. It begins with **account registration and login**, followed by **optional password reset** if needed. Once authenticated, the seeker can **set preferences** such as location, budget, and room type, which are used to **search available rooms**.  
+
+Search results display a **match score**, and if the score meets the threshold, the user can directly **contact the landlord**. Seekers also have options to **save listings** for later, **rate rooms** after a stay, **view ratings** left by others, or **report suspicious listings**. In urgent cases, the **emergency mode** provides instant booking suggestions. The flow ends once the desired action (booking, saving, reporting, or emergency use) is completed.  
+
+This diagram ensures that all **user interactions are structured, verified, and preference-driven**, creating a transparent and efficient room-hunting process.  
+
+---  
 
 
 Admin Flow Diagram
