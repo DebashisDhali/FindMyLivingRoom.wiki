@@ -38,3 +38,13 @@
 9. **Closing/Credits Page** → Project information and developer credits.  
 
 **Flow Example:**  
+
+
+Admin Flow Diagram
+
+The Admin Flow Diagram outlines the administrative responsibilities within the FindMyStay system. The flow starts with admin registration and login, granting access to platform-wide management tools. Admins are primarily responsible for verifying landlord tasks, such as reviewing user reports of fake or abusive listings and applying necessary actions by verifying identities and room listings, ensuring that only trusted content is visible to users.
+
+They also handle moderation by suspending listings or accounts. Additionally, admins can manage platform settings, including system configurations, match score thresholds, and emergency mode policies.
+
+This flow ensures the platform remains safe, reliable, and transparent, protecting both room seekers and landlords while maintaining overall system stability.
+
