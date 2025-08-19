@@ -1,5 +1,6 @@
-# 🏠 FindMyLivingRoom  
-![Project Logo](src/assets/images/project_logo.png)
+# 🏠 FindMyLivingRoom 
+ 
+![Project Logo](src//assets//images//project_logo.png)
 
 ## 1. Team and Title Details  
 **Project Title:** *FindMyLivingRoom* – A platform that helps people search for living rooms for both short-term and long-term periods.  
