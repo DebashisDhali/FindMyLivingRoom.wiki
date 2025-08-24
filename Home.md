@@ -56,6 +56,17 @@ This diagram ensures that all **user interactions are structured, verified, and 
 
 ---  
 
+## Landlord Flow Diagram  
+
+![Admin Flow Diagram](https://github.com/DebashisDhali/FindMyLivingRoom/blob/main/src/assets/images/Landlord_Work_Flow.png)
+
+The **Landlord Flow Diagram** illustrates the workflow for property owners using the *FindMyStay* platform. It begins with **account registration and login**, followed by **identity verification** to build trust and ensure listing authenticity. Verified landlords can **list new rooms**, and later **edit or delete** those listings to keep information accurate.  
+
+When a room seeker shows interest or achieves a high **match score**, landlords receive **match notifications**, can **view seeker profiles**, and initiate **direct chat** with them through in-app or external communication. After a rental period ends, landlords may also **rate tenants** to help maintain transparency.  
+
+This flow ensures that landlords have full control over their property listings while maintaining secure and trustworthy interactions with seekers.  
+
+---
 
 Admin Flow Diagram
 
